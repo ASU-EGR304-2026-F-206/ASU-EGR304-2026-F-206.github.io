@@ -30,4 +30,4 @@ The final design is split into three subsystems. Each subsystem is on its own cu
 |---|---|
 | AJ Bowers | ajbower5@asu.edu |
 | Justin Gonzalez | jjgonz43@asu.edu |
-| Donovan Belt | dbelt808@gmail.com |
+| Donovan Belt | dbelt2@asu.edu |
