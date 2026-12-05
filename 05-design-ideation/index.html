@@ -570,9 +570,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#step-six-video-link" class="md-nav__link">
+  <a href="#final-design-selection" class="md-nav__link">
     <span class="md-ellipsis">
-      Step Six (video link)
+      Final Design Selection
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-the-final-design-differs-from-ideation" class="md-nav__link">
+    <span class="md-ellipsis">
+      How the Final Design Differs from Ideation
     </span>
   </a>
   
@@ -772,9 +781,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#step-six-video-link" class="md-nav__link">
+  <a href="#final-design-selection" class="md-nav__link">
     <span class="md-ellipsis">
-      Step Six (video link)
+      Final Design Selection
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-the-final-design-differs-from-ideation" class="md-nav__link">
+    <span class="md-ellipsis">
+      How the Final Design Differs from Ideation
     </span>
   </a>
   
@@ -808,7 +826,7 @@
 <h2 id="introoverview">Intro/overview</h2>
 <p>Overview of our Brainstorming, and Mock-ups of our automatic pet feeder. Each concept is based on user needs we gathered from product reviews and the Mock-ups below can show different ways our design could make feeding easier, more reliable, and more convenient for pet owners. </p>
 <h2 id="generating-ideas">Generating Ideas</h2>
-<p><a href="https://docs.google.com/spreadsheets/d/1JsgU43wR2RqLS_dOugLTlFD9ctC5pSoCEJuoboHtt4s/edit?usp=sharing">Generating Ideas</a></p>
+<p><a href="https://github.com/user-attachments/files/35922169/Brainstorming.xlsx">Generating Ideas</a></p>
 <p>Below is a table to our Generated Ideas where we took the most important and common user needs and we compiled a list of 100 features that could potentially be used to satisfy the needs with a detail description on what it is or what the function of the feature is.</p>
 <table>
 <thead>
@@ -1322,7 +1340,7 @@
 </tbody>
 </table>
 <h2 id="step-three">Step Three</h2>
-<p><a href="https://docs.google.com/spreadsheets/d/14rYSPKzU6le_88QI3B5IAq3_B2Lat62RiwGScZTgRo8/edit?usp=sharing">Ranking Features</a></p>
+<p><a href="https://github.com/user-attachments/files/35922148/Rankings.xlsx">Ranking Features</a></p>
 <p>Below is a table to our ranking of the features we organized them into categories ranking them on a scale of P10-P1 (P10 being the most important to our team and P1 being the least) with this we then went to rank each feature in their categories with a sub ranking lower numbers meaning they are features we are interested in or think that we would be able to add to our design, higher meaning were not to sure about the incorporation of the feature.</p>
 <table>
 <thead>
@@ -1957,8 +1975,43 @@
 <p>After identifying the features we ranked in their separate categories. The categories are based on safety, customization, ease of use, accuracy and notifications. Each category is ranked with P1 being the best through P10 being the worst. For each feature under a category is ranked from best to worst feature in said category. These rankings are based on what we wanted in our own pet feeder. With this ranking we can pick which features to use and not to use. Do note lower ranking can still be used in the device design.</p>
 <p>Once the rankings were finalized, the team reviewed the top features from each category together to make sure our priorities lined up before moving into the design phase. This discussion helped clarify which features were considered essential versus which ones were simply nice to have, and it gave each team member a clearer target to design around. Comparing notes at this stage also surfaced a few disagreements about priorities, which we resolved by revisiting our original research and requirements to confirm which features actually addressed the core problems we were trying to solve. This step ensured that even though each member would go on to create their own independent design, all three designs would still be grounded in the same shared set of priorities.</p>
 <p>With the feature ranked now we can now start designing the product. This is not going to be the final version of the product, more of a rough draft to show what it would look like. Each team member is responsible for making a 3D design of their own pet feeder with the goal to have 3 different designs to choose from. They are also responsible for explaining how their model works in detail.</p>
-<h2 id="step-six-video-link">Step Six (video link)</h2>
-<p>Embedded a YouTube video that covers the </p>
+<h2 id="final-design-selection">Final Design Selection</h2>
+<p>After each team member presented their own 3D concept, the team discussed the three designs together and agreed to move forward with Donovan's concept as the basis for the final product. We did not use a formal vote or a scoring matrix; the decision was made through group discussion near the end of the ideation phase. Looking back, scoring each concept against our ranked feature categories (safety, ease of use, accuracy, customization and notifications) would have made the decision clearer and easier to justify.</p>
+<h2 id="how-the-final-design-differs-from-ideation">How the Final Design Differs from Ideation</h2>
+<p>The feature list above describes the pet feeder we would build with more time and resources: Wi-Fi notifications (ESP8266), an LCD, a battery backup, sealed and dishwasher-safe containers and a full housing. These features were not realistic to build in a single semester, so we built a simpler version focused on the core functions of the feeder.</p>
+<p>The final design keeps the ideas from our feature list that address the most important user needs:</p>
+<table>
+<thead>
+<tr>
+<th>User need</th>
+<th>Ideation feature</th>
+<th>What we built</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Automatic dispensing</td>
+<td>Electric motor</td>
+<td>Two motors with H-bridge drivers that dispense the food (AJ's board)</td>
+</tr>
+<tr>
+<td>Detect the food level</td>
+<td>Light breaker</td>
+<td>Photoresistors that detect the food level (Justin's board)</td>
+</tr>
+<tr>
+<td>Let owners know when food is low</td>
+<td>LED, buzzer, bell</td>
+<td>Status LEDs (Justin's board) and a speaker that plays a feeding chime and alert tone (Donovan's board)</td>
+</tr>
+<tr>
+<td>Clear way to set the feeder</td>
+<td>Push buttons</td>
+<td>Pushbuttons for user input (Justin's board)</td>
+</tr>
+</tbody>
+</table>
+<p>Our project produced the electronics only. We built and tested three custom PCBs, one per subsystem, each controlled by its own PIC18F57Q43 Curiosity Nano and connected by 8-pin ribbon cables. The physical housing shown in the mockups and cardboard prototype above was not built.</p>
 
 
 
