@@ -12,7 +12,7 @@
       
       
       
-        <link rel="canonical" href="https://embedded-systems-design.github.io/EGR304TeamTemplate/Reflection/">
+        <link rel="canonical" href="https://embedded-systems-design.github.io/EGR304TeamTemplate/08-Reflection/">
       
       
         <link rel="prev" href="../07-Resources/">
@@ -81,6 +81,11 @@
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
+      
+        
+        <a href="#lessons-learned" class="md-skip">
+          Skip to content
+        </a>
       
     </div>
     <div data-md-component="announce">
@@ -545,6 +550,17 @@
       
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Reflection
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -554,6 +570,41 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#lessons-learned" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lessons Learned
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recommendations-for-future-students" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recommendations for Future Students
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -633,6 +684,32 @@
   
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#lessons-learned" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lessons Learned
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recommendations-for-future-students" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recommendations for Future Students
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -646,7 +723,7 @@
                   
 
   
-    <a href="https://github.com/embedded-systems-design/EGR304TeamTemplate/edit/main/docs/Reflection.md" title="Edit this page" class="md-content__button md-icon">
+    <a href="https://github.com/embedded-systems-design/EGR304TeamTemplate/edit/main/docs/08-Reflection.md" title="Edit this page" class="md-content__button md-icon">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4v-2m10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1 2.1 2.1Z"/></svg>
     </a>
@@ -656,6 +733,47 @@
 
   <h1>Reflection</h1>
 
+<h2 id="lessons-learned">Lessons Learned</h2>
+<ol>
+<li>
+<p><strong>Define the interface between boards early and write it down.</strong> Our ribbon cable connections worked best once every pin had a written direction, signal type and meaning in a shared table. Early on, one board expected an active-low signal while the other sent active-high, and a written table would have caught that before any code was written.</p>
+</li>
+<li>
+<p><strong>Keep board-to-board communication as simple as the design allows.</strong> We originally planned UART between boards, but our signals only needed to say "do this now." Two plain digital lines were easier to code, test and debug than a serial protocol would have been.</p>
+</li>
+<li>
+<p><strong>Breadboard and test in stages before the PCB arrives.</strong> Building each subsystem one stage at a time (power first, then the main circuit, then the signal from the microcontroller) and measuring after each stage made it clear exactly where a problem was. When the PCBs arrived, we already trusted the circuits.</p>
+</li>
+<li>
+<p><strong>Never leave an input pin floating.</strong> When a ribbon cable is unplugged, the inputs on the other end are not connected to anything and can read random values. Pull-up or pull-down resistors give every input a known state, and we would add them from the start next time.</p>
+</li>
+<li>
+<p><strong>Run the electrical and design rule checks early and often.</strong> KiCad's ERC and DRC caught wiring mistakes, missing labels and wrong footprints that would have been much harder to find after milling. Custom symbols and footprints, like our Curiosity Nano symbol, also had to be checked carefully against the datasheet.</p>
+</li>
+<li>
+<p><strong>Pick parts that match how the board will be built.</strong> Since our boards were milled and hand-soldered, through-hole parts were much easier to assemble, inspect and replace than small surface-mount packages, even when a surface-mount part had better specifications on paper.</p>
+</li>
+<li>
+<p><strong>The power budget is about more than current.</strong> A linear regulator can have plenty of current capacity and still run close to its temperature limit, because it turns the extra input voltage into heat. Choosing a lower supply voltage was a simple way to reduce that heat.</p>
+</li>
+<li>
+<p><strong>Design for debugging.</strong> Test points, a debug LED, a test button and jumpers that isolate parts of the circuit made troubleshooting and our demos much faster. They took up a little board space but saved hours of work.</p>
+</li>
+<li>
+<p><strong>Learn the lab equipment before you need it.</strong> Many of our measurement problems came from oscilloscope settings, such as the trigger level or probe setting, and not from the circuit itself. Knowing how to set up the scope quickly made testing far less frustrating.</p>
+</li>
+<li>
+<p><strong>Document and organize files as the project goes.</strong> Keeping every image, source file and zip in the GitHub repository with clear file names made the final report much easier to put together than tracking down old links and files at the end of the semester.</p>
+</li>
+</ol>
+<h2 id="recommendations-for-future-students">Recommendations for Future Students</h2>
+<ol>
+<li>Review basic circuit concepts, such as Ohm's law, voltage dividers, pull-up and pull-down resistors and decoupling capacitors, before the semester starts, because every subsystem uses them.</li>
+<li>Learn the basics of KiCad early, especially how to make a custom symbol and footprint, since the schematic and PCB assignments come quickly.</li>
+<li>Practice writing C for a microcontroller and learn how to set pins as inputs or outputs at the register level, because MCC does not always do exactly what your design needs.</li>
+<li>Get comfortable with an oscilloscope and a multimeter, including setting the trigger and probe settings, so you can test your circuits on your own.</li>
+<li>Learn Git, GitHub and Markdown before the first report is due, because every assignment is submitted as a GitHub Pages website.</li>
+</ol>
 
 
 
@@ -663,6 +781,8 @@
 
 
 
+  
+  
 
 
 
