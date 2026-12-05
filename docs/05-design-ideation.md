@@ -8,7 +8,8 @@ Overview of our Brainstorming, and Mock-ups of our automatic pet feeder. Each co
 
 ## Generating Ideas
 
-[Generating Ideas](https://docs.google.com/spreadsheets/d/1JsgU43wR2RqLS_dOugLTlFD9ctC5pSoCEJuoboHtt4s/edit?usp=sharing)
+[Generating Ideas](https://github.com/user-attachments/files/35922169/Brainstorming.xlsx)
+
 
 Below is a table to our Generated Ideas where we took the most important and common user needs and we compiled a list of 100 features that could potentially be used to satisfy the needs with a detail description on what it is or what the function of the feature is.
 
@@ -120,7 +121,8 @@ Below is a table to our Generated Ideas where we took the most important and com
 
 ## Step Three
 
-[Ranking Features](https://docs.google.com/spreadsheets/d/14rYSPKzU6le_88QI3B5IAq3_B2Lat62RiwGScZTgRo8/edit?usp=sharing)
+[Ranking Features](https://github.com/user-attachments/files/35922148/Rankings.xlsx)
+
 
 Below is a table to our ranking of the features we organized them into categories ranking them on a scale of P10-P1 (P10 being the most important to our team and P1 being the least) with this we then went to rank each feature in their categories with a sub ranking lower numbers meaning they are features we are interested in or think that we would be able to add to our design, higher meaning were not to sure about the incorporation of the feature.
 
@@ -251,5 +253,21 @@ Below is a table to our ranking of the features we organized them into categorie
   With the feature ranked now we can now start designing the product. This is not going to be the final version of the product, more of a rough draft to show what it would look like. Each team member is responsible for making a 3D design of their own pet feeder with the goal to have 3 different designs to choose from. They are also responsible for explaining how their model works in detail.
 
 
-## Step Six (video link)
-Embedded a YouTube video that covers the 
+## Final Design Selection
+
+After each team member presented their own 3D concept, the team discussed the three designs together and agreed to move forward with Donovan's concept as the basis for the final product. We did not use a formal vote or a scoring matrix; the decision was made through group discussion near the end of the ideation phase. Looking back, scoring each concept against our ranked feature categories (safety, ease of use, accuracy, customization and notifications) would have made the decision clearer and easier to justify.
+
+## How the Final Design Differs from Ideation
+
+The feature list above describes the pet feeder we would build with more time and resources: Wi-Fi notifications (ESP8266), an LCD, a battery backup, sealed and dishwasher-safe containers and a full housing. These features were not realistic to build in a single semester, so we built a simpler version focused on the core functions of the feeder.
+
+The final design keeps the ideas from our feature list that address the most important user needs:
+
+| User need | Ideation feature | What we built |
+|---|---|---|
+| Automatic dispensing | Electric motor | Two motors with H-bridge drivers that dispense the food (AJ's board) |
+| Detect the food level | Light breaker | Photoresistors that detect the food level (Justin's board) |
+| Let owners know when food is low | LED, buzzer, bell | Status LEDs (Justin's board) and a speaker that plays a feeding chime and alert tone (Donovan's board) |
+| Clear way to set the feeder | Push buttons | Pushbuttons for user input (Justin's board) |
+
+Our project produced the electronics only. We built and tested three custom PCBs, one per subsystem, each controlled by its own PIC18F57Q43 Curiosity Nano and connected by 8-pin ribbon cables. The physical housing shown in the mockups and cardboard prototype above was not built.
