@@ -83,7 +83,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#team-charter" class="md-skip">
+        <a href="#product-mission-statement" class="md-skip">
           Skip to content
         </a>
       
@@ -431,6 +431,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#product-mission-statement" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Mission Statement
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#team-charter" class="md-nav__link">
     <span class="md-ellipsis">
       Team Charter
@@ -440,9 +449,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#product-mission-statement" class="md-nav__link">
+  <a href="#team-composition" class="md-nav__link">
     <span class="md-ellipsis">
-      Product Mission Statement
+      Team Composition
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contact-information" class="md-nav__link">
+    <span class="md-ellipsis">
+      Contact Information
     </span>
   </a>
   
@@ -617,6 +635,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#product-mission-statement" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Mission Statement
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#team-charter" class="md-nav__link">
     <span class="md-ellipsis">
       Team Charter
@@ -626,9 +653,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#product-mission-statement" class="md-nav__link">
+  <a href="#team-composition" class="md-nav__link">
     <span class="md-ellipsis">
-      Product Mission Statement
+      Team Composition
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contact-information" class="md-nav__link">
+    <span class="md-ellipsis">
+      Contact Information
     </span>
   </a>
   
@@ -659,10 +695,67 @@
 
   <h1>Team Organization</h1>
 
-<h2 id="team-charter">Team Charter</h2>
-<p>Team 206 aims to design and manufacture an Automatic Pet Feeder that delivers precise measured meals on a set schedule. Our mission is to serve pet owners with busy work days, long commutes, or travel plans, giving their pets steady, healthy feeding routines even when no one is home. Because owners trust the feeder with their pet’s well-being, it has to work every time, with no hidden gaps. We hold ourselves to that standard through consistent effort and accountability. We value transparency and raise problems early instead of letting them go unspoken. We treat each other with respect and share a commitment to durability, so that what we build holds up under real daily use and under scrutiny. When challenges come up, we work through them openly and together, driven by a shared standard of excellence and pride in the product we deliver.</p>
 <h2 id="product-mission-statement">Product Mission Statement</h2>
-<p>Our mission on team 206 is to design and manufacture a compact and reliable device that can sense real world input, be able to process it, and respond with a purposeful action to solve meaningful everyday problems.</p>
+<blockquote>
+<p><strong>Team 206's mission is to design and build a compact, reliable automatic pet feeder that dispenses measured meals on a schedule, senses how much food is left, and alerts owners and pets with light and sound, so pets keep a healthy routine even when their owners are busy or away.</strong></p>
+</blockquote>
+<h2 id="team-charter">Team Charter</h2>
+<blockquote>
+<p><strong>Team 206 aims to design and manufacture an Automatic Pet Feeder that delivers precise, measured meals on a set schedule. We serve pet owners with busy work days, long commutes or travel plans, giving their pets steady, healthy feeding routines even when no one is home. Because owners trust the feeder with their pet's well-being, it has to work every time, with no hidden gaps. We hold ourselves to that standard through consistent effort and accountability. We value transparency and raise problems early instead of letting them go unspoken. We treat each other with respect and share a commitment to durability, so that what we build holds up under real daily use and under scrutiny. When challenges come up, we work through them openly and together, driven by a shared standard of excellence and pride in the product we deliver.</strong></p>
+</blockquote>
+<p>The full charter, including team goals, communication procedures, meeting schedule, role rotation and conflict resolution, is in the <a href="../Appendix/App-Team-Org/">Team Organization Appendix</a>.</p>
+<h2 id="team-composition">Team Composition</h2>
+<p>The final design is split into three subsystems. Each subsystem is on its own custom PCB with its own PIC18F57Q43 Curiosity Nano, and the boards are connected by 8-pin ribbon cables.</p>
+<table>
+<thead>
+<tr>
+<th>Team Member</th>
+<th>Subsystem</th>
+<th>Responsibilities</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AJ Bowers</td>
+<td>Motor Control (hub)</td>
+<td>Color sensors and two motors with H-bridge drivers that dispense the food. AJ's board is the hub that connects to both other boards.</td>
+</tr>
+<tr>
+<td>Justin Gonzalez</td>
+<td>Sensing &amp; User Input</td>
+<td>Photoresistors that detect the food level, pushbuttons for user input and status LEDs.</td>
+</tr>
+<tr>
+<td>Donovan Belt</td>
+<td>Audio</td>
+<td>LM386 amplifier and speaker that play a feeding chime and an alert tone when signaled by the hub board.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Team roles:</strong> Meeting Leader, Meeting Recorder, Assignment Leader and Project Monitor rotated among the team every two weeks, so each member held every role during the semester.</p>
+<h2 id="contact-information">Contact Information</h2>
+<table>
+<thead>
+<tr>
+<th>Team Member</th>
+<th>Email</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AJ Bowers</td>
+<td>ajbower5@asu.edu</td>
+</tr>
+<tr>
+<td>Justin Gonzalez</td>
+<td>jjgonz43@asu.edu</td>
+</tr>
+<tr>
+<td>Donovan Belt</td>
+<td>dbelt808@gmail.com</td>
+</tr>
+</tbody>
+</table>
 
 
 
