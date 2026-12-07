@@ -85,7 +85,7 @@ Figure 3: UML sequence diagram showing signal transmission between the three sub
 
 3. Continuous fill signal until the upper sensor is covered: The fill signal remains active while the motor dispenses food. Once the selected upper sensor is covered, the sensor board deactivates the fill signal, notifying the motor control board to stop the motor. Figure 2 shows this process.
 
-4. Communication through dedicated digital signals between microcontrollers
+4. Communication through dedicated digital signals between microcontrollers: Our team simplified communication between the three subsystems by using dedicated 0 V and 5 V digital signals. This allowed each microcontroller to recognize specific commands without requiring a more complex communication protocol. Each signal was assigned to a specific pin, allowing the sensor readings to be taken locally and digital commands to be transmitted rather than analog signals. Figure 3 shows the communication between the three subsystems.
 
 5. Coordination of the feeding chime with motor operation
 
