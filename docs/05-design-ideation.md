@@ -279,9 +279,9 @@ The final design keeps the ideas from our feature list that address the most imp
 
 | User need | Ideation feature | What we built |
 |---|---|---|
-| Automatic dispensing | Electric motor | Two motors with H-bridge drivers that dispense the food (AJ's board) |
+| Automatic dispensing | Electric motor | A motors with H-bridge drivers that dispense the food (AJ's board) |
 | Detect the food level | Light breaker | Photoresistors that detect the food level (Justin's board) |
 | Let owners know when food is low | LED, buzzer, bell | Status LEDs (Justin's board) and a speaker that plays a feeding chime and alert tone (Donovan's board) |
 | Clear way to set the feeder | Push buttons | Pushbuttons for user input (Justin's board) |
 
-Our project produced the electronics only. We built and tested three custom PCBs, one per subsystem, each controlled by its own PIC18F57Q43 Curiosity Nano and connected by 8-pin ribbon cables. The physical housing shown in the mockups and cardboard prototype above was not built.
+Our project produced the electronics only. We built and tested three custom PCBs, one per subsystem, each controlled by its own PIC18F57Q43 Curiosity Nano and connected by 8-pin ribbon cables. The physical housing shown in the mockups and cardboard prototype above was not built. We did thought of a rough idea of what the final product would look like if we did build it along with the systems but our project mostly focus on designing our PCB board to do their job and to communicate with others team member's PCB boards. 
