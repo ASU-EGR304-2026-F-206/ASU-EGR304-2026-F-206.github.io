@@ -18,13 +18,15 @@ The boards are connected in which AJ's board is the main hub in the middle, allo
 <img width="1992" height="760" alt="image" src="https://github.com/user-attachments/assets/f011937a-c2a7-43e9-889e-0ae1b3341cdd" />
 
 
-
 Figure 1: Image of the team's block diagram
 
 [Link to Team Block Diagram .drawio](https://drive.google.com/file/d/1Mx9VroMIKU4P2QoKEfkzI6bq_MwS5psE/view?usp=sharing)
 
+[Team Block Diagram Zip](Appendix/Team_Block_Diagram_304.zip.zip)
+
 ## Block Diagram Decision-Making Process
 
+Our team decided to split the block diagram into three subsystems based on the main function of our automated pet feeder: sensors and user input, motor control and audio. This allowed each team member to focus on designing and testing their own subsystem before connecting all three boards together. We decided to use AJ's board as the main hub because the motor control subsystem is responsible for dispensing food and communicating with the audio subsystem. This structure supports our product requirements by incorporating food-level detection, food dispensing, and audible notification. Each subsystem has its own microcontroller, allowing communication between the boards through dedicated digital signals. 
 
 ## Team Connection
 
@@ -56,6 +58,7 @@ Figure 1: Image of the team's block diagram
 
 ## Message Structure
 
+Our team decided to use digital signals of 0 V and 5 V to communicate between the three subsystems. We chose this method because it simplified communication and allowed each microcontroller to recognize specific commands through dedicated pins. We also designated pin 8 of each connector as a shared ground to provide a common voltage reference between the boards. In our final prototype, a button press is used to initiate signal transmission rather than an automated feeding schedule. Justin's subsystem communicates with AJ's motor control subsystem, while AJ's subsystem communicates with Donovan's audio subsystem to trigger the appropritae sound. This message structure allows the three subsystems to work together while keeping communication simple.
 <!-- 
 ![showcase](../image/innovation_showcase_Sp-2025.jpg)  
 **Figure 3:** Innovation Showcase Spring '25, where the products were a STEM-themed display that demonstrates a single scientific/engineering concept with the intended user of K-12 students interested in learning about science, technology, engineering, or math. -->
