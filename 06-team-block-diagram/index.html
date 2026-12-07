@@ -971,7 +971,7 @@
 <td>Justin (RC2)</td>
 <td>AJ (RF4)</td>
 <td>0V / 5V Digital</td>
-<td>Send fill signal from when empty is exposed until top sensor is covered</td>
+<td>Send fill signal until top sensor is covered</td>
 </tr>
 <tr>
 <td>5</td>
@@ -1074,7 +1074,7 @@
 </tbody>
 </table>
 <h2 id="message-structure">Message Structure</h2>
-<p>Our team decided to use 0 V and 5 V digital signals to communicate between the three subsystems. We chose this method because it simplified communication and allowed each microcontroller to recognize specific commands through dedicated pins. We also designated pin 8 of each connector as a shared ground to provide a common voltage reference between the boards. In our final prototype, a button presses initiates signal transmission rather than an automated feeding schedule. Justin's subsystem communicates with AJ's motor control subsystem, while AJ's subsystem communicates with Donovan's audio subsystem to trigger the appropriate sound. This message structure allows the three subsystems to work together while keeping communication simple.</p>
+<p>Our team decided to use 0 V and 5 V digital signals to communicate between the three subsystems. We chose this method because it simplified communication and allowed each microcontroller to recognize specific commands through dedicated pins. We also designated pin 8 of each connector as a shared ground to provide a common voltage reference between the boards. In our final prototype, a button press initiates signal transmission rather than an automated feeding schedule. Justin's subsystem communicates with AJ's motor control subsystem, while AJ's subsystem communicates with Donovan's audio subsystem to trigger the appropriate sound. This message structure allows the three subsystems to work together while keeping communication simple.</p>
 <!-- 
 ![showcase](../image/innovation_showcase_Sp-2025.jpg)  
 **Figure 3:** Innovation Showcase Spring '25, where the products were a STEM-themed display demonstrating a single scientific/engineering concept for K-12 students interested in learning about science, technology, engineering, or math. -->
@@ -1095,7 +1095,7 @@
 <p>Implementation of sensor-controlled motor operation: Rather than programming the motor to dispense a custom amount of food, we decided to focus on communication between the sensor board and the motor control board. We implemented two predetermined food levels using sensors positioned at different heights. This allowed the user to select a desired food level using a button, and the motor would continue dispensing food until the selected sensor was covered. Figure 2 shows how sensor feedback determines when the motor stops dispensing food.</p>
 </li>
 <li>
-<p>Continuous fill signal until the upper sensor is covered: The fill signal remains active while the motor dispenses food. Once the selected upper sensor is covered, the sensor board deactivates the fill signal, notifying the motor control board to stop the motor. Figure 2 shows this process.</p>
+<p>Continuous fill signal until the selected upper sensor is covered: The fill signal remains active while the motor dispenses food. Once the selected upper sensor is covered, the sensor board deactivates the fill signal, notifying the motor control board to stop the motor. Figure 2 shows this process.</p>
 </li>
 <li>
 <p>Communication through dedicated digital signals between microcontrollers: Our team simplified communication between the three subsystems by using dedicated 0 V and 5 V digital signals. This allowed each microcontroller to recognize specific commands without requiring a more complex communication protocol. Each signal was assigned to a specific pin, allowing the sensor readings to be taken locally and digital commands to be transmitted rather than analog signals. Figure 3 shows the communication between the three subsystems.</p>
