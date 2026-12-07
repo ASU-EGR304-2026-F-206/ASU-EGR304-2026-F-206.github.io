@@ -234,7 +234,11 @@ Below is a table to our ranking of the features we organized them into categorie
 
 ## Step Four
 
+### Concept 1: Donovan Belt – Gravity-Fed Feeder with LED Level Indicator
 <img width="994" height="952" alt="Pet-Feeder-Mockup (1)" src="https://github.com/user-attachments/assets/a873ca6e-76b0-41b3-8baf-ee29b0bb3534" />
+This concept is an upright, gravity-fed feeder built as a cardboard prototype. Dry food is stored in a tall container at the top, which the owner refills through a lid that opens from above. Food drops through a dispensing opening at the bottom of the storage area and slides down a ramp into a built-in bowl. The bowl is attached to the base, so a pet cannot tip it over or push it away.
+
+The front of the feeder has two ways to check the food level. A viewing window shows the food inside at a glance, and three LEDs next to the window show the level electronically: green when the feeder is full, yellow when food is running low and red when it is empty. This directly addresses the user need "let owners know when the food is running out," and is easy to understand for pet sitters or anyone else caring for the pet. The outer casing is designed to be smooth so it is easy to wipe clean.
 
 <img width="960" height="720" alt="Cardboard prototype (2)" src="https://github.com/user-attachments/assets/00b9f1c9-a7a1-48dc-9db8-50a3ce5e25e7" />
 
@@ -255,7 +259,13 @@ Below is a table to our ranking of the features we organized them into categorie
 
 ## Final Design Selection
 
-After each team member presented their own 3D concept, the team discussed the three designs together and agreed to move forward with Donovan's concept as the basis for the final product. We did not use a formal vote or a scoring matrix; the decision was made through group discussion near the end of the ideation phase. Looking back, scoring each concept against our ranked feature categories (safety, ease of use, accuracy, customization and notifications) would have made the decision clearer and easier to justify.
+The team chose Concept 1, the gravity-fed feeder with the LED level indicator, as the basis for our final design. We did not use a formal vote or scoring matrix; the decision was made through group discussion near the end of the ideation phase. The concept was a strong fit for our project for three reasons:
+
+1. **It matches our main product requirement.** Our Product Requirements page centers on a green, yellow and red LED level indicator, and this concept was built around that feature.
+2. **It is simple to build.** Gravity does most of the dispensing work, so only one mechanism, a motor that releases food, is needed to automate it.
+3. **It splits naturally into our three subsystems.** Sensing the food level and driving the LEDs (Justin), dispensing the food with motors (AJ) and alerting with sound (Donovan) each map to a separate board.
+
+Looking back, scoring each concept against our ranked feature categories would have made the decision clearer and easier to justify.
 
 ## How the Final Design Differs from Ideation
 
