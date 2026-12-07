@@ -3,7 +3,7 @@ title: Team Block Diagram
 ---
 
 ## Introduction
-As team 206 we are building an automated pet feeder that will not only dispense food but will also monitor how low the food is and alert the user with LEDs and a speaker. Our system is split into three subsystems controlled by their own microchips:
+As team 206 we designed an automated pet feeder that will not only dispense food but will also monitor how low the food is and alert the user with LEDs and a speaker. Our system is split into three subsystems controlled by their own microchips:
 **Justin Gonzalez - Sensors and User Input:** _Uses three photoresistors which detect food level, two buttons for user input and three status LEDs._,
 **AJ Bowers - Motor control:** _Drives the motor that will rotate the part that dispenses the food._,
 **Donovan Belt - Audio:** _Uses an audio amplifier driving the speaker to play a chime for feeding._
@@ -11,7 +11,7 @@ The boards are connected in which AJ's board is the main hub in the middle, allo
 
 ## Team Block Diagram
 
-<img width="1992" height="760" alt="Team_Block_Diagram_304 drawio (2)" src="https://github.com/user-attachments/assets/fecc6ee4-3756-41da-a4a0-25badb41b9b8" />
+<img width="1993" height="760" alt="image" src="https://github.com/user-attachments/assets/9e9604b3-c208-4200-9606-160de95b784c" />
 
 
 
