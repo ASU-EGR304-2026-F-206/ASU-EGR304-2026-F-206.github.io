@@ -10,3 +10,5 @@ title: Resources
 https://youtu.be/aXa8xEfsQVU?si=97CwxU-7rmITlYFY
 
 ## CAD Files
+### Solidworks Files
+[Pet_Feeder_Assembly_2.0.zip](https://github.com/user-attachments/files/35964246/Pet_Feeder_Assembly_2.0.zip)
