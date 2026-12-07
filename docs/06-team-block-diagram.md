@@ -63,18 +63,29 @@ Our team decided to use digital signals of 0 V and 5 V to communicate between th
 ![showcase](../image/innovation_showcase_Sp-2025.jpg)  
 **Figure 3:** Innovation Showcase Spring '25, where the products were a STEM-themed display that demonstrates a single scientific/engineering concept with the intended user of K-12 students interested in learning about science, technology, engineering, or math. -->
 
+## UML Diagrams
 
-## Results
+### Activity Diagram
 
-1. Numbered Point 1
-1. Numbered Point 2
-1. Numbered Point 3
+<img width="609" height="1040" alt="image" src="https://github.com/user-attachments/assets/a04077db-8654-4e88-b903-e4ae52b58f98" />
 
-## Conclusions and Future Work
+Figure 2: UML activity diagram showing the software operation of the automated pet feeder.
 
-## External Links
+### Sequence Diagram
 
-[example link to idealab](https://idealab.asu.edu)
+<img width="500" height="432" alt="image" src="https://github.com/user-attachments/assets/35686f01-4cfb-4cb8-9810-8d7d6e0da921" />
 
+Figure 3: UML sequence diagram showing signal transmission between the three subsystems.
 
+## Top 5 Software Design Changes 
+
+1. Change from automated scheduling to button-controlled feeding: Our original software proposal included an automated feeding schedule. However, we decided to use button-controlled feeding in our final prototype because it allowed us to demonstrate signal transmission and food dispensing more quickly. This also reduced the complexity of our software by eliminating the need for additional buttons and time-setting functions. As shown in Figures 2 and 3, pressing the button initaties the fill signal that activates the motor.
+
+2. Implementation of sensor-controlled motor operation
+
+3. Continuous fill signal until the upper sensor is covered
+
+4. Communication through dedicated digital signals between mircrocontrollers
+
+5. Coordination of the feeding chime with motor operation
 
