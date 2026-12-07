@@ -11,7 +11,7 @@ The boards are connected in which AJ's board is the main hub in the middle, allo
 
 ## Team Block Diagram
 
-<img width="1993" height="760" alt="image" src="https://github.com/user-attachments/assets/9e9604b3-c208-4200-9606-160de95b784c" />
+<img width="1992" height="760" alt="image" src="https://github.com/user-attachments/assets/f011937a-c2a7-43e9-889e-0ae1b3341cdd" />
 
 
 
@@ -27,7 +27,7 @@ Connector between Justin and AJ
 |----------|----------|----------|----------|----------|
 |1|-|-|-|not used|
 |2|-|-|-|not used|
-|3|Justin (RB2)|AJ (RF6)|0V / 5V Digital| Spare digital signal |
+|3|Justin (RB2)|AJ (RF5)|0V / 5V Digital| Spare digital signal |
 |4|Justin (RC2)|AJ (RF4)|0V / 5V Digital|Send fill signal from when empty is exposed until top sensor is covered |
 |5|Justin (RC3)|AJ (RF6)|0V / 5V Digital| Spare digital signal|
 |6|-|-|-|not used|
