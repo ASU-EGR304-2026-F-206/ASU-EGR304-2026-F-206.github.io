@@ -240,8 +240,12 @@ This concept is an upright, gravity-fed feeder built as a cardboard prototype. D
 
 The front of the feeder has two ways to check the food level. A viewing window shows the food inside at a glance, and three LEDs next to the window show the level electronically: green when the feeder is full, yellow when food is running low and red when it is empty. This directly addresses the user need "let owners know when the food is running out," and is easy to understand for pet sitters or anyone else caring for the pet. The outer casing is designed to be smooth so it is easy to wipe clean.
 
+### Concept 2: Justin Gonzalez - Customizable Dog Feeder
 <img width="960" height="720" alt="Cardboard prototype (2)" src="https://github.com/user-attachments/assets/00b9f1c9-a7a1-48dc-9db8-50a3ce5e25e7" />
 
+This cardboard prototype shows the proposed layout and functionality of the customizable dog feeder. The design allows the user to adjust feeding time and portion sizes using buttons, while the LCD screen displays the selected settings. LED indicators notify the user of the current operating mode and when the feeder needs refilling. The elevated design also allows the dog bowl to be easily removed for cleaning.
+
+### Concept 3: AJ - 
 <img width="1267" height="718" alt="image" src="https://github.com/user-attachments/assets/a2432558-1953-4fc8-aff9-531cb21b7db9" />
 
 
