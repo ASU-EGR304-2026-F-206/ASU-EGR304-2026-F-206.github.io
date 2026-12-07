@@ -18,10 +18,12 @@ Kevin Nichols<br>
 </center>
 
 ## Team Introduction
-We’re designing an Automatic Pet Feeder that serves measured meals on a set schedule. Our goal is to help Pets keep a healthy routine even when their owners are at work, in a rush, or away on a trip.
+Our team designed an Automatic Pet Feeder with the goal of serving measured meals on a set schedule. Our goal is to help Pets keep a healthy routine even when their owners are at work, in a rush, or away on a trip. Our final prototype demonstrates communication between three custom built PCBs, with a button activated signal transmission and how the three subsystems would work together to know when and how much food to dispense.
 
 Who We Serve
 Busy pet owners who want peace of mind while away from home or in a time crunch.
+
+<img width="594" height="774" alt="IMG_3510" src="https://github.com/user-attachments/assets/f19657a8-5cd2-4ae5-a4f6-c6d6afba9ade" />
 
 Our Team
 
