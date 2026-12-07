@@ -83,7 +83,7 @@ Figure 3: UML sequence diagram showing signal transmission between the three sub
 
 2. Implementation of sensor-controlled motor operation: Rather than programming the motor to dispense a custom amount of food, we decided to focus on communication between the sensor board and the motor control board. We implemented two predetermined food levels using sensors positioned at different heights. This allowed the user to select a desired food level using a button, and the motor would continue dispensing food until the selected sensor was covered. Figure 2 shows how sensor feedback determines when the motor stops dispensing food.
 
-3. Continuous fill signal until the upper sensor is covered
+3. Continuous fill signal until the upper sensor is covered: The fill signal remains active while the motor dispenses food. Once the selected upper sensor is covered, the sensor board deactivates the fill signal, notifying the motor control board to stop the motor. Figure 2 shows this process.
 
 4. Communication through dedicated digital signals between microcontrollers
 
