@@ -1101,7 +1101,7 @@
 <p>Communication through dedicated digital signals between microcontrollers: Our team simplified communication between the three subsystems by using dedicated 0 V and 5 V digital signals. This allowed each microcontroller to recognize specific commands without requiring a more complex communication protocol. Each signal was assigned to a specific pin, allowing the sensor readings to be taken locally and digital commands to be transmitted rather than analog signals. Figure 3 shows the communication between the three subsystems.</p>
 </li>
 <li>
-<p>Coordination of the feeding chime with motor operation</p>
+<p>Coordination of the feeding chime with motor operation: Our team connected the audio board directly to the motor control board rather than the sensor board. We made this decision to prevent the feeding chime from playing immediately when the selected upper sensor is covered, since the motor may still be dispensing food. Instead, the motor control board sends a digital signal to the audio board after the motor stops. This ensures the feeding chime plays only after food dispensing is complete, as shown in Figure 3.</p>
 </li>
 </ol>
 
