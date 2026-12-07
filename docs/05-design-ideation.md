@@ -245,10 +245,10 @@ The front of the feeder has two ways to check the food level. A viewing window s
 
 This cardboard prototype shows the proposed layout and functionality of the customizable dog feeder. The design allows the user to adjust feeding time and portion sizes using buttons, while the LCD screen displays the selected settings. LED indicators notify the user of the current operating mode and when the feeder needs refilling. The elevated design also allows the dog bowl to be easily removed for cleaning.
 
-### Concept 3: AJ - 
+### Concept 3: AJ - Pet Stop
 <img width="1267" height="718" alt="image" src="https://github.com/user-attachments/assets/a2432558-1953-4fc8-aff9-531cb21b7db9" />
 
-
+This 3D model of the feeder was design to dispense water and food in to bowls. The bowl are able to be removed from the feeder if needed for any reason. The feeder was able to track the food and water levels in the feeder and display the levels on the LED screen on the front of the feeder. To top it all off, the feeder also has a lid for each container to keep the food and water in a clean place to store food and water. 
 
 ## Step Five
 
