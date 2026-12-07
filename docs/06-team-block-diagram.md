@@ -37,7 +37,7 @@ Our team decided to split the block diagram into three subsystems based on the m
 |1|-|-|-|not used|
 |2|-|-|-|not used|
 |3|Justin (RB2)|AJ (RF5)|0V / 5V Digital| Spare digital signal |
-|4|Justin (RC2)|AJ (RF4)|0V / 5V Digital|Send fill signal from when empty is exposed until top sensor is covered |
+|4|Justin (RC2)|AJ (RF4)|0V / 5V Digital|Send fill signal until top sensor is covered |
 |5|Justin (RC3)|AJ (RF6)|0V / 5V Digital| Spare digital signal|
 |6|-|-|-|not used|
 |7|-|-|-|not used|
@@ -58,7 +58,7 @@ Our team decided to split the block diagram into three subsystems based on the m
 
 ## Message Structure
 
-Our team decided to use 0 V and 5 V digital signals to communicate between the three subsystems. We chose this method because it simplified communication and allowed each microcontroller to recognize specific commands through dedicated pins. We also designated pin 8 of each connector as a shared ground to provide a common voltage reference between the boards. In our final prototype, a button presses initiates signal transmission rather than an automated feeding schedule. Justin's subsystem communicates with AJ's motor control subsystem, while AJ's subsystem communicates with Donovan's audio subsystem to trigger the appropriate sound. This message structure allows the three subsystems to work together while keeping communication simple.
+Our team decided to use 0 V and 5 V digital signals to communicate between the three subsystems. We chose this method because it simplified communication and allowed each microcontroller to recognize specific commands through dedicated pins. We also designated pin 8 of each connector as a shared ground to provide a common voltage reference between the boards. In our final prototype, a button press initiates signal transmission rather than an automated feeding schedule. Justin's subsystem communicates with AJ's motor control subsystem, while AJ's subsystem communicates with Donovan's audio subsystem to trigger the appropriate sound. This message structure allows the three subsystems to work together while keeping communication simple.
 <!-- 
 ![showcase](../image/innovation_showcase_Sp-2025.jpg)  
 **Figure 3:** Innovation Showcase Spring '25, where the products were a STEM-themed display demonstrating a single scientific/engineering concept for K-12 students interested in learning about science, technology, engineering, or math. -->
@@ -83,7 +83,7 @@ Figure 3: UML sequence diagram showing signal transmission between the three sub
 
 2. Implementation of sensor-controlled motor operation: Rather than programming the motor to dispense a custom amount of food, we decided to focus on communication between the sensor board and the motor control board. We implemented two predetermined food levels using sensors positioned at different heights. This allowed the user to select a desired food level using a button, and the motor would continue dispensing food until the selected sensor was covered. Figure 2 shows how sensor feedback determines when the motor stops dispensing food.
 
-3. Continuous fill signal until the upper sensor is covered: The fill signal remains active while the motor dispenses food. Once the selected upper sensor is covered, the sensor board deactivates the fill signal, notifying the motor control board to stop the motor. Figure 2 shows this process.
+3. Continuous fill signal until the selected upper sensor is covered: The fill signal remains active while the motor dispenses food. Once the selected upper sensor is covered, the sensor board deactivates the fill signal, notifying the motor control board to stop the motor. Figure 2 shows this process.
 
 4. Communication through dedicated digital signals between microcontrollers: Our team simplified communication between the three subsystems by using dedicated 0 V and 5 V digital signals. This allowed each microcontroller to recognize specific commands without requiring a more complex communication protocol. Each signal was assigned to a specific pin, allowing the sensor readings to be taken locally and digital commands to be transmitted rather than analog signals. Figure 3 shows the communication between the three subsystems.
 
