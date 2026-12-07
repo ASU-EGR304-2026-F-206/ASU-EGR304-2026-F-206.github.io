@@ -3,15 +3,15 @@ title: Team Block Diagram
 ---
 
 ## Introduction
-As team 206 we designed an automated pet feeder that will not only dispense food but will also monitor how low the food is and alert the user with LEDs and a speaker. Our system is split into three subsystems controlled by their own microchips
+As Team 206, we designed an automated pet feeder that not only dispenses food but also monitors the food level and alerts the user with LEDs and a speaker. Our system is split into three subsystems controlled by their own microchips
 
-**Justin Gonzalez - Sensors and User Input:** _Uses three photoresistors which detect food level, two buttons for user input and three status LEDs._,
+**Justin Gonzalez - Sensors and User Input:** _Uses three photoresistors which detect food level, two buttons for user input, and three status LEDs._,
 
 **AJ Bowers - Motor control:** _Drives the motor that will rotate the part that dispenses the food._,
 
 **Donovan Belt - Audio:** _Uses an audio amplifier driving the speaker to play a chime for feeding._
 
-The boards are connected in which AJ's board is the main hub in the middle, allowing Justin and Donovan boards to connect through an 8-pin ribbon cable, while reserving all pin 8's for ground. Every ribbon cable pin connects to the microcontroller so that all communication between the subsystems goes through it instead of being wired directly to the sensors or actuators.
+The boards are connected so that AJ's board is the main hub in the middle, allowing Justin and Donovan boards to connect through an 8-pin ribbon cable, while reserving all pin 8s for ground. Each ribbon cable pin connects to the microcontroller, so all subsystem communication goes through it instead of being wired directly to the sensors or actuators.
 
 ## Team Block Diagram
 
@@ -58,10 +58,10 @@ Our team decided to split the block diagram into three subsystems based on the m
 
 ## Message Structure
 
-Our team decided to use digital signals of 0 V and 5 V to communicate between the three subsystems. We chose this method because it simplified communication and allowed each microcontroller to recognize specific commands through dedicated pins. We also designated pin 8 of each connector as a shared ground to provide a common voltage reference between the boards. In our final prototype, a button press is used to initiate signal transmission rather than an automated feeding schedule. Justin's subsystem communicates with AJ's motor control subsystem, while AJ's subsystem communicates with Donovan's audio subsystem to trigger the appropritae sound. This message structure allows the three subsystems to work together while keeping communication simple.
+Our team decided to use 0 V and 5 V digital signals to communicate between the three subsystems. We chose this method because it simplified communication and allowed each microcontroller to recognize specific commands through dedicated pins. We also designated pin 8 of each connector as a shared ground to provide a common voltage reference between the boards. In our final prototype, a button presses initiates signal transmission rather than an automated feeding schedule. Justin's subsystem communicates with AJ's motor control subsystem, while AJ's subsystem communicates with Donovan's audio subsystem to trigger the appropriate sound. This message structure allows the three subsystems to work together while keeping communication simple.
 <!-- 
 ![showcase](../image/innovation_showcase_Sp-2025.jpg)  
-**Figure 3:** Innovation Showcase Spring '25, where the products were a STEM-themed display that demonstrates a single scientific/engineering concept with the intended user of K-12 students interested in learning about science, technology, engineering, or math. -->
+**Figure 3:** Innovation Showcase Spring '25, where the products were a STEM-themed display demonstrating a single scientific/engineering concept for K-12 students interested in learning about science, technology, engineering, or math. -->
 
 ## UML Diagrams
 
@@ -79,13 +79,14 @@ Figure 3: UML sequence diagram showing signal transmission between the three sub
 
 ## Top 5 Software Design Changes 
 
-1. Change from automated scheduling to button-controlled feeding: Our original software proposal included an automated feeding schedule. However, we decided to use button-controlled feeding in our final prototype because it allowed us to demonstrate signal transmission and food dispensing more quickly. This also reduced the complexity of our software by eliminating the need for additional buttons and time-setting functions. As shown in Figures 2 and 3, pressing the button initaties the fill signal that activates the motor.
+1. Change from automated scheduling to button-controlled feeding: Our original software proposal included an automated feeding schedule. However, we used button-controlled feeding in our final prototype because it let us demonstrate signal transmission and food dispensing more quickly. This also reduced software complexity by eliminating the need for additional buttons and time-setting functions. As shown in Figures 2 and 3, pressing the button initiates the fill signal that activates the motor.
 
-2. Implementation of sensor-controlled motor operation
+2. Implementation of sensor-controlled motor operation: Rather than programming the motor to dispense a custom amount of food, we decided to focus on communication between the sensor board and the motor control board. We implemented two predetermined food levels using sensors positioned at different heights. This allowed the user to select a desired food level using a button, and the motor would continue dispensing food until the selected sensor was covered. Figure 2 shows how sensor feedback determines when the motor stops dispensing food.
 
 3. Continuous fill signal until the upper sensor is covered
 
-4. Communication through dedicated digital signals between mircrocontrollers
+4. Communication through dedicated digital signals between microcontrollers
 
 5. Coordination of the feeding chime with motor operation
+
 
